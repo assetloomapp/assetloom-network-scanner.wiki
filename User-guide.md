@@ -1,4 +1,4 @@
-# AssetLoom Local Scanner User Guide
+# [AssetLoom](https://assetloom.com) Local Scanner User Guide
 
 This guide explains how to install, configure, run, and troubleshoot the
 AssetLoom Phase 2 local network scanner.
